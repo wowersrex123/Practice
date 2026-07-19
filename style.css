@@ -1,0 +1,52 @@
+/* Styles the overall background and fonts */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Makes the page take up the full screen height */
+  }
+  
+  /* Styles the white container block */
+  .card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+  }
+  
+  /* Styles the main title inside the card */
+  h1 {
+    color: #333333;
+    margin-bottom: 15px;
+    font-size: 28px;
+  }
+  
+  /* Styles the descriptive paragraph */
+  p {
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+  }
+  
+  /* Styles the link to look like a solid button */
+  .cta-button {
+    display: inline-block;
+    background-color: #6c5ce7;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none; /* Removes the default link underline */
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.2s ease;
+  }
+  
+  /* Changes the button color when you hover over it */
+  .cta-button:hover {
+    background-color: #5b4bc4;
+  }
